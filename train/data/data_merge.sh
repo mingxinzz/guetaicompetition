@@ -1,0 +1,1 @@
+python data_merge.py 桂电气候.json train1.json train2.json train3.json train4.json --output-dir /home/ubuntu/guet_llm/data
